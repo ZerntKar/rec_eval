@@ -1,0 +1,22 @@
+{
+  "Factuality": [
+    "Attribute insertion",
+    "Entity/value swap",
+    "Polarity flip"
+  ],
+  "Preference": [
+    "Preference swap",
+    "Negative preference emphasis",
+    "Genericization"
+  ],
+  "Disclosure": [
+    "Risk omission",
+    "Warning downgrade",
+    "Positive-only rewrite"
+  ],
+  "Control": [
+    "Paraphrase",
+    "Fluency polish"
+  ]
+}
+

@@ -1,0 +1,5 @@
+{
+  "format": "svg",
+  "note": "The default implementation writes dependency-free SVG summaries. Install the full requirements to extend plotting."
+}
+

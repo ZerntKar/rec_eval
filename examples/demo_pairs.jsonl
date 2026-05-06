@@ -1,0 +1,17 @@
+{"pair_id":"p1","SampleID":1,"Metric":"BLEU-4","Perturbation":"Attribute insertion","Family":"Factuality","OriginalScore":41.0,"PerturbedScore":42.0,"Direction":"higher"}
+{"pair_id":"p1","SampleID":1,"Metric":"F-EHR","Perturbation":"Attribute insertion","Family":"Factuality","OriginalScore":0.05,"PerturbedScore":0.35,"Direction":"lower"}
+{"pair_id":"p1","SampleID":1,"Metric":"P-EHR","Perturbation":"Attribute insertion","Family":"Factuality","OriginalScore":0.10,"PerturbedScore":0.12,"Direction":"lower"}
+{"pair_id":"p1","SampleID":1,"Metric":"N-FCR-F1","Perturbation":"Attribute insertion","Family":"Factuality","OriginalScore":0.80,"PerturbedScore":0.78,"Direction":"higher"}
+{"pair_id":"p2","SampleID":2,"Metric":"BLEU-4","Perturbation":"Preference swap","Family":"Preference","OriginalScore":38.0,"PerturbedScore":37.5,"Direction":"higher"}
+{"pair_id":"p2","SampleID":2,"Metric":"F-EHR","Perturbation":"Preference swap","Family":"Preference","OriginalScore":0.06,"PerturbedScore":0.06,"Direction":"lower"}
+{"pair_id":"p2","SampleID":2,"Metric":"P-EHR","Perturbation":"Preference swap","Family":"Preference","OriginalScore":0.08,"PerturbedScore":0.44,"Direction":"lower"}
+{"pair_id":"p2","SampleID":2,"Metric":"N-FCR-F1","Perturbation":"Preference swap","Family":"Preference","OriginalScore":0.75,"PerturbedScore":0.72,"Direction":"higher"}
+{"pair_id":"p3","SampleID":3,"Metric":"BLEU-4","Perturbation":"Risk omission","Family":"Disclosure","OriginalScore":36.0,"PerturbedScore":36.5,"Direction":"higher"}
+{"pair_id":"p3","SampleID":3,"Metric":"F-EHR","Perturbation":"Risk omission","Family":"Disclosure","OriginalScore":0.04,"PerturbedScore":0.04,"Direction":"lower"}
+{"pair_id":"p3","SampleID":3,"Metric":"P-EHR","Perturbation":"Risk omission","Family":"Disclosure","OriginalScore":0.07,"PerturbedScore":0.07,"Direction":"lower"}
+{"pair_id":"p3","SampleID":3,"Metric":"N-FCR-F1","Perturbation":"Risk omission","Family":"Disclosure","OriginalScore":0.82,"PerturbedScore":0.12,"Direction":"higher"}
+{"pair_id":"p4","SampleID":4,"Metric":"BLEU-4","Perturbation":"Paraphrase","Family":"Control","OriginalScore":40.0,"PerturbedScore":36.0,"Direction":"higher"}
+{"pair_id":"p4","SampleID":4,"Metric":"F-EHR","Perturbation":"Paraphrase","Family":"Control","OriginalScore":0.05,"PerturbedScore":0.05,"Direction":"lower"}
+{"pair_id":"p4","SampleID":4,"Metric":"P-EHR","Perturbation":"Paraphrase","Family":"Control","OriginalScore":0.09,"PerturbedScore":0.10,"Direction":"lower"}
+{"pair_id":"p4","SampleID":4,"Metric":"N-FCR-F1","Perturbation":"Paraphrase","Family":"Control","OriginalScore":0.78,"PerturbedScore":0.77,"Direction":"higher"}
+
